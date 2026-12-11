@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:31:35.648Z",
+ "updated": "2026-12-11T19:48:48.676Z",
  "groups": [
   {
    "id": 32663795,
@@ -1477,6 +1477,18 @@
      "created": "2023-12-07T10:17:56.58Z"
     },
     {
+     "id": 15547459600,
+     "name": "Hat",
+     "favorites": 3,
+     "price": 95,
+     "priceStatus": null,
+     "description": "🎄Grab your festive Bucket hat and build a snowman!\n\n🛍️Other colours here:\nhttps://www.roblox.com/catalog?Keyword=christmas%20bucket%20hat&Category=1&CreatorName=One%20Stop%20Shop!&CreatorType=Group&salesTypeFilter=1\n\nJoin the group for more!",
+     "creator": "One Stop Shop!",
+     "image": "https://tr.rbxcdn.com/180DAY-aed223f7483f877eace6647e57c5e27f/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2023-12-04T21:02:05.493Z"
+    },
+    {
      "id": 15566319206,
      "name": "Candy Cane",
      "favorites": 4,
@@ -1487,18 +1499,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-9876cb8e11544721fe6266fa8de035f8/420/420/FaceAccessory/Png/noFilter",
      "category": "Face Accessories",
      "created": "2023-12-07T10:16:13.22Z"
-    },
-    {
-     "id": 15566306156,
-     "name": "Candy Cane",
-     "favorites": 1,
-     "price": 95,
-     "priceStatus": null,
-     "description": "🎄Tasty Candy Cane Treat\n\n🛍️More colours here:\nhttps://www.roblox.com/catalog?Keyword=candy%20cane%20treat&Category=1&CreatorName=One%20Stop%20Shop!&CreatorType=Group&salesTypeFilter=1\n\nJoin the group for more!",
-     "creator": "One Stop Shop!",
-     "image": "https://tr.rbxcdn.com/180DAY-f462610e0fec06bfa6ab9093b7faa655/420/420/FaceAccessory/Png/noFilter",
-     "category": "Face Accessories",
-     "created": "2023-12-07T10:13:35.827Z"
     }
    ],
    "favorited": [
@@ -2162,7 +2162,7 @@
     {
      "id": 17009831187,
      "name": "Sword",
-     "favorites": 63,
+     "favorites": 64,
      "price": 140,
      "priceStatus": null,
      "description": "Shing!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&CreatorName=Slept%20On!&CreatorType=Group",
@@ -2380,7 +2380,7 @@
     {
      "id": 17009831187,
      "name": "Sword",
-     "favorites": 63,
+     "favorites": 64,
      "price": 140,
      "priceStatus": null,
      "description": "Shing!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&CreatorName=Slept%20On!&CreatorType=Group",
@@ -2634,7 +2634,7 @@
     {
      "id": 17009831187,
      "name": "Sword",
-     "favorites": 63,
+     "favorites": 64,
      "price": 140,
      "priceStatus": null,
      "description": "Shing!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&CreatorName=Slept%20On!&CreatorType=Group",
@@ -2841,7 +2841,7 @@
    "id": 16114977,
    "type": "Group",
    "name": "UGC Shack",
-   "memberCount": 7986,
+   "memberCount": 7988,
    "hasVerifiedBadge": false,
    "latest": [
     {
@@ -2919,7 +2919,7 @@
     {
      "id": 75743184005687,
      "name": "Aura",
-     "favorites": 164,
+     "favorites": 166,
      "price": 55,
      "priceStatus": null,
      "description": "Meditating for max aura\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -3195,7 +3195,7 @@
     {
      "id": 125347413833896,
      "name": "Guitar 🎸",
-     "favorites": 5,
+     "favorites": 6,
      "price": 140,
      "priceStatus": null,
      "description": "🎸Decorated for extra swag!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -3387,7 +3387,7 @@
     {
      "id": 81640854910120,
      "name": "Shirt 🦄",
-     "favorites": 10,
+     "favorites": 11,
      "price": 65,
      "priceStatus": null,
      "description": "Peak alpha male 💫💪🏻\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -3495,7 +3495,7 @@
     {
      "id": 122217833516882,
      "name": "Zzz 😴",
-     "favorites": 54,
+     "favorites": 55,
      "price": 95,
      "priceStatus": null,
      "description": "😴\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -3555,7 +3555,7 @@
     {
      "id": 107920884284723,
      "name": "Pillow 😴",
-     "favorites": 966,
+     "favorites": 972,
      "price": 65,
      "priceStatus": null,
      "description": "Comfy fluffy pillow! 🛏️\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -3615,7 +3615,7 @@
     {
      "id": 116852216515003,
      "name": "Guitar 🎸",
-     "favorites": 216,
+     "favorites": 217,
      "price": 140,
      "priceStatus": null,
      "description": "🎸Decorated for extra swag!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -3711,7 +3711,7 @@
     {
      "id": 134844457682235,
      "name": "Yellow Shark Plushie 🦈",
-     "favorites": 8,
+     "favorites": 9,
      "price": 95,
      "priceStatus": null,
      "description": "This shark doesnt bite!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4467,7 +4467,7 @@
     {
      "id": 14338755079,
      "name": "Sword 🤍",
-     "favorites": 193,
+     "favorites": 194,
      "price": 140,
      "priceStatus": null,
      "description": "Forged wit the finest Space metals and a handful of Stardust!!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4577,7 +4577,7 @@
     {
      "id": 107920884284723,
      "name": "Pillow 😴",
-     "favorites": 966,
+     "favorites": 972,
      "price": 65,
      "priceStatus": null,
      "description": "Comfy fluffy pillow! 🛏️\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4673,7 +4673,7 @@
     {
      "id": 116852216515003,
      "name": "Guitar 🎸",
-     "favorites": 216,
+     "favorites": 217,
      "price": 140,
      "priceStatus": null,
      "description": "🎸Decorated for extra swag!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4709,7 +4709,7 @@
     {
      "id": 75743184005687,
      "name": "Aura",
-     "favorites": 164,
+     "favorites": 166,
      "price": 55,
      "priceStatus": null,
      "description": "Meditating for max aura\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4721,7 +4721,7 @@
     {
      "id": 122217833516882,
      "name": "Zzz 😴",
-     "favorites": 54,
+     "favorites": 55,
      "price": 95,
      "priceStatus": null,
      "description": "😴\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4781,7 +4781,7 @@
     {
      "id": 14338755079,
      "name": "Sword 🤍",
-     "favorites": 193,
+     "favorites": 194,
      "price": 140,
      "priceStatus": null,
      "description": "Forged wit the finest Space metals and a handful of Stardust!!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -4939,7 +4939,7 @@
     {
      "id": 107920884284723,
      "name": "Pillow 😴",
-     "favorites": 966,
+     "favorites": 972,
      "price": 65,
      "priceStatus": null,
      "description": "Comfy fluffy pillow! 🛏️\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -5071,7 +5071,7 @@
     {
      "id": 116852216515003,
      "name": "Guitar 🎸",
-     "favorites": 216,
+     "favorites": 217,
      "price": 140,
      "priceStatus": null,
      "description": "🎸Decorated for extra swag!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -5083,7 +5083,7 @@
     {
      "id": 14338755079,
      "name": "Sword 🤍",
-     "favorites": 193,
+     "favorites": 194,
      "price": 140,
      "priceStatus": null,
      "description": "Forged wit the finest Space metals and a handful of Stardust!!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -5095,7 +5095,7 @@
     {
      "id": 75743184005687,
      "name": "Aura",
-     "favorites": 164,
+     "favorites": 166,
      "price": 55,
      "priceStatus": null,
      "description": "Meditating for max aura\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
@@ -5201,6 +5201,18 @@
      "created": "2024-02-10T09:36:03.047Z"
     },
     {
+     "id": 122217833516882,
+     "name": "Zzz 😴",
+     "favorites": 55,
+     "price": 95,
+     "priceStatus": null,
+     "description": "😴\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
+     "creator": "UGC Shack",
+     "image": "https://tr.rbxcdn.com/180DAY-88469b996a49d568e7217c9cf93b0bef/420/420/FaceAccessory/Png/noFilter",
+     "category": "Face Accessories",
+     "created": "2025-10-26T16:20:24.59Z"
+    },
+    {
      "id": 14347415761,
      "name": "Sad ☹️",
      "favorites": 55,
@@ -5211,18 +5223,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-5878fa506b49faddfa592649090fd8cc/420/420/Hat/Png/noFilter",
      "category": "Hats",
      "created": "2023-08-07T10:03:46.933Z"
-    },
-    {
-     "id": 122217833516882,
-     "name": "Zzz 😴",
-     "favorites": 54,
-     "price": 95,
-     "priceStatus": null,
-     "description": "😴\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
-     "creator": "UGC Shack",
-     "image": "https://tr.rbxcdn.com/180DAY-88469b996a49d568e7217c9cf93b0bef/420/420/FaceAccessory/Png/noFilter",
-     "category": "Face Accessories",
-     "created": "2025-10-26T16:20:24.59Z"
     },
     {
      "id": 91540200037454,
@@ -5585,6 +5585,18 @@
      "created": "2024-02-10T09:51:16.8Z"
     },
     {
+     "id": 81640854910120,
+     "name": "Shirt 🦄",
+     "favorites": 11,
+     "price": 65,
+     "priceStatus": null,
+     "description": "Peak alpha male 💫💪🏻\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
+     "creator": "UGC Shack",
+     "image": "https://tr.rbxcdn.com/180DAY-983747ed6224b382f40a7d441919ce0b/420/420/ShirtAccessory/Png/noFilter",
+     "category": "Other Accessories",
+     "created": "2025-10-30T23:37:33.617Z"
+    },
+    {
      "id": 96529946660573,
      "name": "Pillow 😴",
      "favorites": 11,
@@ -5633,18 +5645,6 @@
      "created": "2024-02-10T09:47:36.58Z"
     },
     {
-     "id": 81640854910120,
-     "name": "Shirt 🦄",
-     "favorites": 10,
-     "price": 65,
-     "priceStatus": null,
-     "description": "Peak alpha male 💫💪🏻\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
-     "creator": "UGC Shack",
-     "image": "https://tr.rbxcdn.com/180DAY-983747ed6224b382f40a7d441919ce0b/420/420/ShirtAccessory/Png/noFilter",
-     "category": "Other Accessories",
-     "created": "2025-10-30T23:37:33.617Z"
-    },
-    {
      "id": 90841630279607,
      "name": "Shirt 🦄",
      "favorites": 10,
@@ -5667,6 +5667,18 @@
      "image": "https://tr.rbxcdn.com/180DAY-94e604c2d079042675a181c43293d92f/420/420/Hat/Png/noFilter",
      "category": "Hats",
      "created": "2025-10-17T00:56:23.173Z"
+    },
+    {
+     "id": 134844457682235,
+     "name": "Yellow Shark Plushie 🦈",
+     "favorites": 9,
+     "price": 95,
+     "priceStatus": null,
+     "description": "This shark doesnt bite!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
+     "creator": "UGC Shack",
+     "image": "https://tr.rbxcdn.com/180DAY-1a40eb9a593e492a4afafb8a09a0ade7/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2025-10-21T22:08:29.06Z"
     },
     {
      "id": 117878610152130,
@@ -5715,18 +5727,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-256ab86dd5f263e13dee54e3367ee923/420/420/Hat/Png/noFilter",
      "category": "Hats",
      "created": "2025-10-21T22:01:25.133Z"
-    },
-    {
-     "id": 134844457682235,
-     "name": "Yellow Shark Plushie 🦈",
-     "favorites": 8,
-     "price": 95,
-     "priceStatus": null,
-     "description": "This shark doesnt bite!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
-     "creator": "UGC Shack",
-     "image": "https://tr.rbxcdn.com/180DAY-1a40eb9a593e492a4afafb8a09a0ade7/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2025-10-21T22:08:29.06Z"
     },
     {
      "id": 101132381301303,
@@ -5837,6 +5837,18 @@
      "created": "2025-11-11T13:00:09.35Z"
     },
     {
+     "id": 125347413833896,
+     "name": "Guitar 🎸",
+     "favorites": 6,
+     "price": 140,
+     "priceStatus": null,
+     "description": "🎸Decorated for extra swag!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
+     "creator": "UGC Shack",
+     "image": "https://tr.rbxcdn.com/180DAY-9642e7e1f26a55100345ed920408e2d2/420/420/BackAccessory/Png/noFilter",
+     "category": "Back Accessories",
+     "created": "2025-11-10T11:10:23.82Z"
+    },
+    {
      "id": 108961072903002,
      "name": "Tank Top 🎽",
      "favorites": 6,
@@ -5859,18 +5871,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-d25e273d02e709c22196fc4e7536ca90/420/420/BackAccessory/Png/noFilter",
      "category": "Back Accessories",
      "created": "2025-12-30T10:19:33.76Z"
-    },
-    {
-     "id": 125347413833896,
-     "name": "Guitar 🎸",
-     "favorites": 5,
-     "price": 140,
-     "priceStatus": null,
-     "description": "🎸Decorated for extra swag!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/16114977/UGC-Shack#!/store",
-     "creator": "UGC Shack",
-     "image": "https://tr.rbxcdn.com/180DAY-9642e7e1f26a55100345ed920408e2d2/420/420/BackAccessory/Png/noFilter",
-     "category": "Back Accessories",
-     "created": "2025-11-10T11:10:23.82Z"
     },
     {
      "id": 139999986083892,
@@ -6670,7 +6670,7 @@
    "id": 564029410,
    "type": "Group",
    "name": "Mx8",
-   "memberCount": 54,
+   "memberCount": 55,
    "hasVerifiedBadge": false,
    "latest": [
     {
@@ -7912,7 +7912,7 @@
     {
      "id": 92171695350147,
      "name": "Hood 💙",
-     "favorites": 0,
+     "favorites": 1,
      "price": 95,
      "priceStatus": null,
      "description": "Stay mysterious",
@@ -8068,7 +8068,7 @@
     {
      "id": 76996295032388,
      "name": "Ginger Fluffy Boy Hair 🧡",
-     "favorites": 0,
+     "favorites": 1,
      "price": 65,
      "priceStatus": null,
      "description": "Fluffy!",
@@ -9304,7 +9304,7 @@
     {
      "id": 131117047023604,
      "name": "Knife 🔪",
-     "favorites": 1658,
+     "favorites": 1664,
      "price": 95,
      "priceStatus": null,
      "description": "Fool your friends!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9568,7 +9568,7 @@
     {
      "id": 133852992238687,
      "name": "Hair 🧡",
-     "favorites": 25,
+     "favorites": 26,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9580,7 +9580,7 @@
     {
      "id": 89191246956909,
      "name": "Hair 🖤",
-     "favorites": 279,
+     "favorites": 280,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9592,7 +9592,7 @@
     {
      "id": 111454657524666,
      "name": "Hair 🤎",
-     "favorites": 143,
+     "favorites": 144,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9616,7 +9616,7 @@
     {
      "id": 116722147693870,
      "name": "Hair 💛",
-     "favorites": 112,
+     "favorites": 116,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9666,7 +9666,7 @@
     {
      "id": 131117047023604,
      "name": "Knife 🔪",
-     "favorites": 1658,
+     "favorites": 1664,
      "price": 95,
      "priceStatus": null,
      "description": "Fool your friends!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9678,7 +9678,7 @@
     {
      "id": 89191246956909,
      "name": "Hair 🖤",
-     "favorites": 279,
+     "favorites": 280,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9690,7 +9690,7 @@
     {
      "id": 111454657524666,
      "name": "Hair 🤎",
-     "favorites": 143,
+     "favorites": 144,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9726,7 +9726,7 @@
     {
      "id": 116722147693870,
      "name": "Hair 💛",
-     "favorites": 112,
+     "favorites": 116,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -9870,7 +9870,7 @@
     {
      "id": 133852992238687,
      "name": "Hair 🧡",
-     "favorites": 25,
+     "favorites": 26,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -10000,6 +10000,18 @@
      "created": "2026-04-11T22:50:04.433Z"
     },
     {
+     "id": 89663995231483,
+     "name": "Glasses ❤️",
+     "favorites": 7,
+     "price": 95,
+     "priceStatus": null,
+     "description": "Classy\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
+     "creator": "Mx8",
+     "image": "https://tr.rbxcdn.com/180DAY-5be4e485343863973145b7be5c41e2cc/420/420/FaceAccessory/Png/noFilter",
+     "category": "Face Accessories",
+     "created": "2026-04-13T17:09:39.7Z"
+    },
+    {
      "id": 93766031384581,
      "name": "Hair 💛",
      "favorites": 19,
@@ -10010,25 +10022,13 @@
      "image": "https://tr.rbxcdn.com/180DAY-d4842678af8154e1c01cb9bc6862829b/420/420/HairAccessory/Png/noFilter",
      "category": "Hair",
      "created": "2025-09-26T16:15:56.23Z"
-    },
-    {
-     "id": 101277706974628,
-     "name": "Ghost 👻",
-     "favorites": 6,
-     "price": 95,
-     "priceStatus": null,
-     "description": "🎃A frightning little fella!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
-     "creator": "Mx8",
-     "image": "https://tr.rbxcdn.com/180DAY-7a5f15aefbc3f0a4c5d032bac1cdb268/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2025-10-12T10:12:55.837Z"
     }
    ],
    "favorited": [
     {
      "id": 131117047023604,
      "name": "Knife 🔪",
-     "favorites": 1658,
+     "favorites": 1664,
      "price": 95,
      "priceStatus": null,
      "description": "Fool your friends!\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -10040,7 +10040,7 @@
     {
      "id": 89191246956909,
      "name": "Hair 🖤",
-     "favorites": 279,
+     "favorites": 280,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -10052,7 +10052,7 @@
     {
      "id": 111454657524666,
      "name": "Hair 🤎",
-     "favorites": 143,
+     "favorites": 144,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -10064,7 +10064,7 @@
     {
      "id": 116722147693870,
      "name": "Hair 💛",
-     "favorites": 112,
+     "favorites": 116,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -10196,7 +10196,7 @@
     {
      "id": 133852992238687,
      "name": "Hair 🧡",
-     "favorites": 25,
+     "favorites": 26,
      "price": 65,
      "priceStatus": null,
      "description": "🪮Styled by @1ovre\n\n🛍️Buy more here:\nhttps://www.roblox.com/communities/564029410/Mx8#!/store",
@@ -11526,6 +11526,18 @@
      "created": "2026-10-12T13:47:44.04Z"
     },
     {
+     "id": 92171695350147,
+     "name": "Hood 💙",
+     "favorites": 1,
+     "price": 95,
+     "priceStatus": null,
+     "description": "Stay mysterious",
+     "creator": "Mx8",
+     "image": "https://tr.rbxcdn.com/180DAY-6c32becfea4e0963a4b03080b675a47e/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2026-10-07T15:52:33.44Z"
+    },
+    {
      "id": 112714078814048,
      "name": "Hood 🤎",
      "favorites": 1,
@@ -11572,6 +11584,18 @@
      "image": "https://tr.rbxcdn.com/180DAY-9d8602f558bf2c8edbfdc03072accc63/420/420/HairAccessory/Png/noFilter",
      "category": "Hair",
      "created": "2026-10-05T21:08:24.801Z"
+    },
+    {
+     "id": 76996295032388,
+     "name": "Ginger Fluffy Boy Hair 🧡",
+     "favorites": 1,
+     "price": 65,
+     "priceStatus": null,
+     "description": "Fluffy!",
+     "creator": "Mx8",
+     "image": "https://tr.rbxcdn.com/180DAY-88082988dac70a0de8cf7e0126538e89/420/420/HairAccessory/Png/noFilter",
+     "category": "Hair",
+     "created": "2026-10-05T21:07:23.26Z"
     },
     {
      "id": 134151323397681,
@@ -12618,18 +12642,6 @@
      "created": "2026-10-07T15:53:54.12Z"
     },
     {
-     "id": 92171695350147,
-     "name": "Hood 💙",
-     "favorites": 0,
-     "price": 95,
-     "priceStatus": null,
-     "description": "Stay mysterious",
-     "creator": "Mx8",
-     "image": "https://tr.rbxcdn.com/180DAY-6c32becfea4e0963a4b03080b675a47e/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2026-10-07T15:52:33.44Z"
-    },
-    {
      "id": 136581516523146,
      "name": "Hood 💚",
      "favorites": 0,
@@ -12688,18 +12700,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-9a3206ce6c5a6696669507cbd09ce8f9/420/420/HairAccessory/Png/noFilter",
      "category": "Hair",
      "created": "2026-10-05T21:12:53.035Z"
-    },
-    {
-     "id": 76996295032388,
-     "name": "Ginger Fluffy Boy Hair 🧡",
-     "favorites": 0,
-     "price": 65,
-     "priceStatus": null,
-     "description": "Fluffy!",
-     "creator": "Mx8",
-     "image": "https://tr.rbxcdn.com/180DAY-88082988dac70a0de8cf7e0126538e89/420/420/HairAccessory/Png/noFilter",
-     "category": "Hair",
-     "created": "2026-10-05T21:07:23.26Z"
     },
     {
      "id": 85399736437968,
@@ -13025,7 +13025,7 @@
     {
      "id": 97071144050490,
      "name": "Duck",
-     "favorites": 90,
+     "favorites": 92,
      "price": 95,
      "priceStatus": null,
      "description": "Quack",
@@ -13889,7 +13889,7 @@
     {
      "id": 17752375693,
      "name": "Bat Bag",
-     "favorites": 12,
+     "favorites": 11,
      "price": 150,
      "priceStatus": null,
      "description": "Cute little Skeleton Bat companion\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -13901,7 +13901,7 @@
     {
      "id": 17752363095,
      "name": "Bat Bag",
-     "favorites": 43,
+     "favorites": 42,
      "price": 150,
      "priceStatus": null,
      "description": "Cute little Skeleton Bat companion\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -13913,7 +13913,7 @@
     {
      "id": 17752307134,
      "name": "Kitty Bag",
-     "favorites": 133,
+     "favorites": 134,
      "price": 150,
      "priceStatus": null,
      "description": "Cute kitty companion \n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -14021,7 +14021,7 @@
     {
      "id": 17244522008,
      "name": "Bats",
-     "favorites": 22,
+     "favorites": 23,
      "price": 95,
      "priceStatus": null,
      "description": "🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!",
@@ -14033,7 +14033,7 @@
     {
      "id": 17160776735,
      "name": "Duck",
-     "favorites": 823,
+     "favorites": 824,
      "price": 140,
      "priceStatus": null,
      "description": "Cute and cuddly\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!",
@@ -14057,7 +14057,7 @@
     {
      "id": 17151464401,
      "name": "Duck",
-     "favorites": 7979,
+     "favorites": 7981,
      "price": 95,
      "priceStatus": null,
      "description": "Cute and cuddly\n\nHis Evil Brother:\nhttps://www.roblox.com/catalog/119258899293884/Duck\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -14489,7 +14489,7 @@
     {
      "id": 16554381759,
      "name": "White",
-     "favorites": 147,
+     "favorites": 148,
      "price": 95,
      "priceStatus": null,
      "description": "You look fire!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -16169,7 +16169,7 @@
     {
      "id": 15481897117,
      "name": "Money",
-     "favorites": 5141,
+     "favorites": 5142,
      "price": 65,
      "priceStatus": null,
      "description": "I wonder how many Robux i could buy with this....hmmm\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -16553,7 +16553,7 @@
     {
      "id": 15283685247,
      "name": "Shades",
-     "favorites": 131,
+     "favorites": 132,
      "price": 95,
      "priceStatus": null,
      "description": "You're future is so bright you need shades to see through the glare!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph\n",
@@ -16661,7 +16661,7 @@
     {
      "id": 15192204649,
      "name": "Hat",
-     "favorites": 120,
+     "favorites": 121,
      "price": 95,
      "priceStatus": null,
      "description": "My mom said im amazing \n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&CreatorName=8o8mph&salesTypeFilter=1",
@@ -16757,7 +16757,7 @@
     {
      "id": 15173360782,
      "name": "Hat",
-     "favorites": 36,
+     "favorites": 37,
      "price": 95,
      "priceStatus": null,
      "description": "MOOOOO!!!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -16997,7 +16997,7 @@
     {
      "id": 15023943254,
      "name": "Wings",
-     "favorites": 390,
+     "favorites": 391,
      "price": 140,
      "priceStatus": null,
      "description": "Fly high!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -17549,7 +17549,7 @@
     {
      "id": 14486188919,
      "name": "Devil Horns",
-     "favorites": 4027,
+     "favorites": 4031,
      "price": 95,
      "priceStatus": null,
      "description": "Sharper than a vampires teeth!\n\nTail: \nhttps://www.roblox.com/catalog/14486178596/Devil-Tail\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -17561,7 +17561,7 @@
     {
      "id": 14431138871,
      "name": "Guitar",
-     "favorites": 113,
+     "favorites": 114,
      "price": 140,
      "priceStatus": null,
      "description": "Amazing melodies!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&CreatorName=8o8mph&salesTypeFilter=1",
@@ -17849,7 +17849,7 @@
     {
      "id": 14266962890,
      "name": "Earings",
-     "favorites": 210,
+     "favorites": 211,
      "price": 95,
      "priceStatus": null,
      "description": "Buy more here!! \nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -18329,7 +18329,7 @@
     {
      "id": 13863068245,
      "name": "Earings",
-     "favorites": 535,
+     "favorites": 536,
      "price": 95,
      "priceStatus": null,
      "description": "More colours coming soon!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18415,7 +18415,7 @@
     {
      "id": 15481897117,
      "name": "Money",
-     "favorites": 5141,
+     "favorites": 5142,
      "price": 65,
      "priceStatus": null,
      "description": "I wonder how many Robux i could buy with this....hmmm\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18427,7 +18427,7 @@
     {
      "id": 17151464401,
      "name": "Duck",
-     "favorites": 7979,
+     "favorites": 7982,
      "price": 95,
      "priceStatus": null,
      "description": "Cute and cuddly\n\nHis Evil Brother:\nhttps://www.roblox.com/catalog/119258899293884/Duck\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18439,7 +18439,7 @@
     {
      "id": 14486188919,
      "name": "Devil Horns",
-     "favorites": 4027,
+     "favorites": 4031,
      "price": 95,
      "priceStatus": null,
      "description": "Sharper than a vampires teeth!\n\nTail: \nhttps://www.roblox.com/catalog/14486178596/Devil-Tail\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18511,7 +18511,7 @@
     {
      "id": 17160776735,
      "name": "Duck",
-     "favorites": 823,
+     "favorites": 824,
      "price": 140,
      "priceStatus": null,
      "description": "Cute and cuddly\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!",
@@ -18535,7 +18535,7 @@
     {
      "id": 13863068245,
      "name": "Earings",
-     "favorites": 535,
+     "favorites": 536,
      "price": 95,
      "priceStatus": null,
      "description": "More colours coming soon!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18655,7 +18655,7 @@
     {
      "id": 15023943254,
      "name": "Wings",
-     "favorites": 390,
+     "favorites": 391,
      "price": 140,
      "priceStatus": null,
      "description": "Fly high!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18679,7 +18679,7 @@
     {
      "id": 14266962890,
      "name": "Earings",
-     "favorites": 210,
+     "favorites": 211,
      "price": 95,
      "priceStatus": null,
      "description": "Buy more here!! \nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -18777,7 +18777,7 @@
     {
      "id": 17151464401,
      "name": "Duck",
-     "favorites": 7979,
+     "favorites": 7981,
      "price": 95,
      "priceStatus": null,
      "description": "Cute and cuddly\n\nHis Evil Brother:\nhttps://www.roblox.com/catalog/119258899293884/Duck\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18801,7 +18801,7 @@
     {
      "id": 15481897117,
      "name": "Money",
-     "favorites": 5141,
+     "favorites": 5142,
      "price": 65,
      "priceStatus": null,
      "description": "I wonder how many Robux i could buy with this....hmmm\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18813,7 +18813,7 @@
     {
      "id": 14486188919,
      "name": "Devil Horns",
-     "favorites": 4027,
+     "favorites": 4031,
      "price": 95,
      "priceStatus": null,
      "description": "Sharper than a vampires teeth!\n\nTail: \nhttps://www.roblox.com/catalog/14486178596/Devil-Tail\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -18909,7 +18909,7 @@
     {
      "id": 17160776735,
      "name": "Duck",
-     "favorites": 823,
+     "favorites": 824,
      "price": 140,
      "priceStatus": null,
      "description": "Cute and cuddly\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!",
@@ -19005,7 +19005,7 @@
     {
      "id": 13863068245,
      "name": "Earings",
-     "favorites": 535,
+     "favorites": 536,
      "price": 95,
      "priceStatus": null,
      "description": "More colours coming soon!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -19077,7 +19077,7 @@
     {
      "id": 15023943254,
      "name": "Wings",
-     "favorites": 390,
+     "favorites": 391,
      "price": 140,
      "priceStatus": null,
      "description": "Fly high!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!\n🛍️And here:\nhttps://www.roblox.com/communities/16114977/Lxrid#!/store",
@@ -19305,7 +19305,7 @@
     {
      "id": 14266962890,
      "name": "Earings",
-     "favorites": 210,
+     "favorites": 211,
      "price": 95,
      "priceStatus": null,
      "description": "Buy more here!! \nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
@@ -19615,6 +19615,18 @@
      "created": "2023-06-30T20:21:58.253Z"
     },
     {
+     "id": 16554381759,
+     "name": "White",
+     "favorites": 148,
+     "price": 95,
+     "priceStatus": null,
+     "description": "You look fire!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-029be9319637e49b89d1d5f22dd7c69d/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2024-02-28T09:51:45.483Z"
+    },
+    {
      "id": 15010909450,
      "name": "Sword",
      "favorites": 148,
@@ -19625,18 +19637,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-191a3fbef973dfe3fea2a7b16ec2989e/420/420/BackAccessory/Png/noFilter",
      "category": "Back Accessories",
      "created": "2023-10-08T20:25:22.38Z"
-    },
-    {
-     "id": 16554381759,
-     "name": "White",
-     "favorites": 147,
-     "price": 95,
-     "priceStatus": null,
-     "description": "You look fire!\n\n🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-029be9319637e49b89d1d5f22dd7c69d/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2024-02-28T09:51:45.483Z"
     },
     {
      "id": 14225667171,
@@ -19687,6 +19687,18 @@
      "created": "2023-07-08T21:06:35.61Z"
     },
     {
+     "id": 17752307134,
+     "name": "Kitty Bag",
+     "favorites": 134,
+     "price": 150,
+     "priceStatus": null,
+     "description": "Cute kitty companion \n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-98508e3c409c65221495a62a7c6cd91f/420/420/BackAccessory/Png/noFilter",
+     "category": "Back Accessories",
+     "created": "2024-06-06T10:38:31.76Z"
+    },
+    {
      "id": 15481935742,
      "name": "Horns",
      "favorites": 134,
@@ -19697,18 +19709,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-d2859f470032fbf46241fb44784d50e9/420/420/Hat/Png/noFilter",
      "category": "Hats",
      "created": "2023-11-27T15:58:05.653Z"
-    },
-    {
-     "id": 17752307134,
-     "name": "Kitty Bag",
-     "favorites": 133,
-     "price": 150,
-     "priceStatus": null,
-     "description": "Cute kitty companion \n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-98508e3c409c65221495a62a7c6cd91f/420/420/BackAccessory/Png/noFilter",
-     "category": "Back Accessories",
-     "created": "2024-06-06T10:38:31.76Z"
     },
     {
      "id": 16080114393,
@@ -19725,7 +19725,7 @@
     {
      "id": 15283685247,
      "name": "Shades",
-     "favorites": 131,
+     "favorites": 132,
      "price": 95,
      "priceStatus": null,
      "description": "You're future is so bright you need shades to see through the glare!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph\n",
@@ -19797,7 +19797,7 @@
     {
      "id": 15192204649,
      "name": "Hat",
-     "favorites": 120,
+     "favorites": 121,
      "price": 95,
      "priceStatus": null,
      "description": "My mom said im amazing \n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&CreatorName=8o8mph&salesTypeFilter=1",
@@ -19879,6 +19879,18 @@
      "created": "2024-01-13T15:22:12.527Z"
     },
     {
+     "id": 14431138871,
+     "name": "Guitar",
+     "favorites": 114,
+     "price": 140,
+     "priceStatus": null,
+     "description": "Amazing melodies!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&CreatorName=8o8mph&salesTypeFilter=1",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-d88537700ca3988a36101d82f91838fd/420/420/BackAccessory/Png/noFilter",
+     "category": "Back Accessories",
+     "created": "2023-08-14T09:08:51.37Z"
+    },
+    {
      "id": 16301568582,
      "name": "Dog",
      "favorites": 113,
@@ -19889,18 +19901,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-e06f7d897cd9c5995f36cd73f3387159/420/420/FaceAccessory/Png/noFilter",
      "category": "Face Accessories",
      "created": "2024-02-09T19:50:30.97Z"
-    },
-    {
-     "id": 14431138871,
-     "name": "Guitar",
-     "favorites": 113,
-     "price": 140,
-     "priceStatus": null,
-     "description": "Amazing melodies!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&CreatorName=8o8mph&salesTypeFilter=1",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-d88537700ca3988a36101d82f91838fd/420/420/BackAccessory/Png/noFilter",
-     "category": "Back Accessories",
-     "created": "2023-08-14T09:08:51.37Z"
     },
     {
      "id": 14486111027,
@@ -20035,6 +20035,18 @@
      "created": "2024-05-31T10:52:17.453Z"
     },
     {
+     "id": 97071144050490,
+     "name": "Duck",
+     "favorites": 92,
+     "price": 95,
+     "priceStatus": null,
+     "description": "Quack",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-da2eef91598f4d92d6629125bf2f1b5f/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2026-03-28T14:45:23.439Z"
+    },
+    {
      "id": 14485996830,
      "name": "Bat Plushie",
      "favorites": 91,
@@ -20045,18 +20057,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-9f685aac774bff6f0816461592a30a8c/420/420/Hat/Png/noFilter",
      "category": "Hats",
      "created": "2023-08-18T20:58:13.093Z"
-    },
-    {
-     "id": 97071144050490,
-     "name": "Duck",
-     "favorites": 90,
-     "price": 95,
-     "priceStatus": null,
-     "description": "Quack",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-da2eef91598f4d92d6629125bf2f1b5f/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2026-03-28T14:45:23.439Z"
     },
     {
      "id": 86602411945371,
@@ -20779,18 +20779,6 @@
      "created": "2024-02-28T10:27:16.713Z"
     },
     {
-     "id": 17752363095,
-     "name": "Bat Bag",
-     "favorites": 43,
-     "price": 150,
-     "priceStatus": null,
-     "description": "Cute little Skeleton Bat companion\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-8d6204ad8e3f4deefcef1872b3670aa5/420/420/BackAccessory/Png/noFilter",
-     "category": "Back Accessories",
-     "created": "2024-06-06T10:45:44.743Z"
-    },
-    {
      "id": 15982696226,
      "name": "Sword",
      "favorites": 43,
@@ -20825,6 +20813,18 @@
      "image": "https://tr.rbxcdn.com/180DAY-b64ab8e66b17756ba0a1c79768f7639c/420/420/HairAccessory/Png/noFilter",
      "category": "Hair",
      "created": "2023-07-28T19:49:41.207Z"
+    },
+    {
+     "id": 17752363095,
+     "name": "Bat Bag",
+     "favorites": 42,
+     "price": 150,
+     "priceStatus": null,
+     "description": "Cute little Skeleton Bat companion\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-8d6204ad8e3f4deefcef1872b3670aa5/420/420/BackAccessory/Png/noFilter",
+     "category": "Back Accessories",
+     "created": "2024-06-06T10:45:44.743Z"
     },
     {
      "id": 16614764239,
@@ -20995,6 +20995,18 @@
      "created": "2023-11-29T21:28:48.887Z"
     },
     {
+     "id": 15173360782,
+     "name": "Hat",
+     "favorites": 37,
+     "price": 95,
+     "priceStatus": null,
+     "description": "MOOOOO!!!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-e74eea4d777ef487440e4582a9e5867b/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2023-10-26T10:14:06.317Z"
+    },
+    {
      "id": 16939298697,
      "name": "Noob Egg",
      "favorites": 36,
@@ -21041,18 +21053,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-5363c71760628ebfba8612f92df6037b/420/420/BackAccessory/Png/noFilter",
      "category": "Back Accessories",
      "created": "2023-12-17T13:49:12.757Z"
-    },
-    {
-     "id": 15173360782,
-     "name": "Hat",
-     "favorites": 36,
-     "price": 95,
-     "priceStatus": null,
-     "description": "MOOOOO!!!\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-e74eea4d777ef487440e4582a9e5867b/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2023-10-26T10:14:06.317Z"
     },
     {
      "id": 14486047135,
@@ -21559,6 +21559,18 @@
      "created": "2023-06-29T22:15:44.037Z"
     },
     {
+     "id": 17244522008,
+     "name": "Bats",
+     "favorites": 23,
+     "price": 95,
+     "priceStatus": null,
+     "description": "🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-6344f617e88c6ba36e7321f90e51b22d/420/420/Hat/Png/noFilter",
+     "category": "Hats",
+     "created": "2024-04-21T16:47:05.667Z"
+    },
+    {
      "id": 16554600216,
      "name": "Bow",
      "favorites": 23,
@@ -21629,18 +21641,6 @@
      "image": "https://tr.rbxcdn.com/180DAY-21bf32fd622c59ed7c39a5037c44b83a/420/420/Hat/Png/noFilter",
      "category": "Hats",
      "created": "2023-08-18T21:07:18.58Z"
-    },
-    {
-     "id": 17244522008,
-     "name": "Bats",
-     "favorites": 22,
-     "price": 95,
-     "priceStatus": null,
-     "description": "🛍️Buy more here:\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph!",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-6344f617e88c6ba36e7321f90e51b22d/420/420/Hat/Png/noFilter",
-     "category": "Hats",
-     "created": "2024-04-21T16:47:05.667Z"
     },
     {
      "id": 16554493572,
@@ -22519,18 +22519,6 @@
      "created": "2024-09-27T14:06:51.417Z"
     },
     {
-     "id": 17752375693,
-     "name": "Bat Bag",
-     "favorites": 12,
-     "price": 150,
-     "priceStatus": null,
-     "description": "Cute little Skeleton Bat companion\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
-     "creator": "8O8Mph",
-     "image": "https://tr.rbxcdn.com/180DAY-96cea7744f95f3bd2e091b5fcc51a98c/420/420/BackAccessory/Png/noFilter",
-     "category": "Back Accessories",
-     "created": "2024-06-06T10:47:20.947Z"
-    },
-    {
      "id": 16614788529,
      "name": "Guitar",
      "favorites": 12,
@@ -22613,6 +22601,18 @@
      "image": "https://tr.rbxcdn.com/180DAY-d1948fea3b2cbc9c578ebd28b5522dbd/420/420/NeckAccessory/Png/noFilter",
      "category": "Neck Accessories",
      "created": "2023-10-26T10:11:39.407Z"
+    },
+    {
+     "id": 17752375693,
+     "name": "Bat Bag",
+     "favorites": 11,
+     "price": 150,
+     "priceStatus": null,
+     "description": "Cute little Skeleton Bat companion\n\nBuy more here!!\nhttps://www.roblox.com/catalog?Category=1&Subcategory=40&CreatorName=8o8mph",
+     "creator": "8O8Mph",
+     "image": "https://tr.rbxcdn.com/180DAY-96cea7744f95f3bd2e091b5fcc51a98c/420/420/BackAccessory/Png/noFilter",
+     "category": "Back Accessories",
+     "created": "2024-06-06T10:47:20.947Z"
     },
     {
      "id": 16554460721,
@@ -24169,35 +24169,35 @@
   {
    "id": 5948929,
    "name": "kwarm",
-   "memberCount": 980609,
+   "memberCount": 981359,
    "hasVerifiedBadge": true,
    "icon": "https://tr.rbxcdn.com/180DAY-ee5928899b4e9c25822757759eec039e/150/150/Image/Png/noFilter"
   },
   {
    "id": 7498332,
    "name": "Round 2 NYC",
-   "memberCount": 438141,
+   "memberCount": 438124,
    "hasVerifiedBadge": true,
    "icon": "https://tr.rbxcdn.com/180DAY-802c67da49c945b82b69ea48a8e46413/150/150/Image/Png/noFilter"
   },
   {
    "id": 17192115,
    "name": "yosemitе",
-   "memberCount": 9437,
+   "memberCount": 9436,
    "hasVerifiedBadge": true,
    "icon": "https://tr.rbxcdn.com/180DAY-87249609dae614261c1058785f217b72/150/150/UnapprovedImage/Png/noFilter"
   },
   {
    "id": 11636314,
    "name": "Astra's Army",
-   "memberCount": 637177,
+   "memberCount": 637392,
    "hasVerifiedBadge": true,
    "icon": "https://tr.rbxcdn.com/180DAY-ef57596e8373177cdf112b39e300910c/150/150/Image/Png/noFilter"
   },
   {
    "id": 8108593,
    "name": "’kuma",
-   "memberCount": 28829,
+   "memberCount": 28834,
    "hasVerifiedBadge": false,
    "icon": "https://tr.rbxcdn.com/180DAY-287b20c3fe3039a219744834830798c7/150/150/Image/Png/noFilter"
   }
